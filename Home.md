@@ -24,7 +24,7 @@ Everything other than **1.** and **2.** shouldn't be modified, unless there's a 
 The place to set permissions is classified as (6.).
 Again, if you're not having problems, you don't need to change it.  
 
-The error logging setting is intended for developers, and has been moved from `picpost.php` to `potiboard.php` for this reason.
+The ’picpost.systemlog’ setting is intended for developers, and has been moved from `config.php` to `potiboard.php` for this reason.
 
 ### Do I need to modify the config.php?
 
