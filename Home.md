@@ -29,7 +29,7 @@ If you have config.php already set, it will work as it is.
 ## FAQ
 
 - I updated the php file, but the display doesn't change.
-  - This is because the html file is not updated. Try writing an update in admin mode. Or, post anything. However, I think it's better not to post too meaningless.
+  - This is because the html file is not updated. Try writing an update in admin mode. Or, post anything. The html files will be updated when there is any post.
 - The text of the file is one line!
   - Since the line feed code is "LF", it may be displayed in one line with old windows software. Please use an editor that supports "LF".
 - I can't download from Github.
