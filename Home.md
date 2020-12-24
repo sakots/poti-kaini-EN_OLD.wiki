@@ -41,7 +41,6 @@ Otherwise they should work as they are.
   - Since the line feed code is "LF", it may be displayed in one line with old windows software. Please use an editor that supports "LF".
 - I can't download from Github.
   - Try using guest mode as your browser extension may be in the way. Or, don't use IE.
-  - Also, you can always try using a git client, and cloning the repository.
 - NIHONGO! I don't understand Japanese!
   - That's why I'm making a wiki.
 
