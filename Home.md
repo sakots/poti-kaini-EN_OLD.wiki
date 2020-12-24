@@ -1,6 +1,12 @@
-# Welcome to the POTI-board-Kai NI wiki
+# Welcome to the POTI-board-Kai Ni wiki
 
-I'm trying to translate for someone who doesn't understand Japanese sentences.
+I'm trying to translate for someone who doesn't understand Japanese sentences. (by sakots)
+
+---
+
+_Now anyone with a Github account can edit the wiki. Let's make it better._
+
+---
 
 ## config.php
 
