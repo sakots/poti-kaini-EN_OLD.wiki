@@ -47,6 +47,7 @@ Please use an editor that supports the "LF" line ending, like [Notepad++](https:
 
 ### I can't download from GitHub.
 Try using guest/incognito mode as your browser extensions may be in the way or use a newer browser.
+GitHub does not support Internet Explorer. Use a modern browser.
 
 ### 日本語! I don't understand Japanese!
 That's why this wiki exists.
